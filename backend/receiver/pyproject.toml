@@ -1,0 +1,5 @@
+[project]
+name = "opspilot"
+version = "1.0.0"
+description = "OpsPilot incident simulation and recovery"
+requires-python = ">=3.11"

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.log
+*.sqlite*
+.venv/
+__pycache__/
+*.pyc
+data/
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.graftcode/
